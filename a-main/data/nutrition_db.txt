@@ -1,0 +1,38 @@
+food_name,calories_per_100g,protein,carbs,fat
+apple,52,0.3,14,0.2
+banana,89,1.1,23,0.3
+banh beo,120,4,25,0.5
+banh bo loc,180,3.5,40,0.8
+banh bot loc,180,3.5,40,0.8
+banh canh,110,4.5,22,0.5
+banh chung,185,4.5,28,6
+banh cuon CAO BANG,140,6,25,2.5
+banh gio,160,5,20,7
+banh mi,250,9,30,10
+banh pia,400,5,55,18
+banh tet,190,4.8,30,5.5
+banh trang nuong,220,6,35,6.5
+banh xeo,160,6.5,20,6
+bun bo,85,5.5,10,2.5
+bun dau mam tom,150,10,15,5.5
+bun rieu,80,4.5,10,2.2
+bun thit nuong,165,8,25,4
+ca kho,150,16,2,8.5
+canh chua,45,3,5,1.5
+chao,50,2,10,0.5
+cherry,50,1,12,0.3
+com tam,180,8,25,5.5
+cucumber,15,0.7,3.6,0.1
+grapes,67,0.6,18,0.4
+hu tieu,90,5,12,2.5
+kiwi,61,1.1,15,0.5
+lemon,29,1.1,9,0.3
+mango,60,0.8,15,0.4
+mi quang,140,6.5,22,3
+nem,240,10,20,13
+orange,47,0.9,12,0.1
+pho,95,6,12,2.5
+pinapple,50,0.5,13,0.1
+tomato,18,0.9,3.9,0.2
+water_melon,30,0.6,8,0.2
+xoi,220,5.5,45,2
